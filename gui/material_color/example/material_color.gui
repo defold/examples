@@ -1,0 +1,43 @@
+script: "/example/material_color.gui_script"
+fonts {
+  name: "default"
+  font: "/example/example.font"
+}
+nodes {
+  position {
+    x: 360.0
+    y: 390.0
+  }
+  size {
+    x: 280.0
+    y: 280.0
+  }
+  color {
+    x: 0.15
+    y: 0.4
+    z: 0.8
+  }
+  type: TYPE_BOX
+  id: "box"
+  material: "tint"
+}
+nodes {
+  position {
+    x: 360.0
+    y: 198.0
+  }
+  scale {
+    x: 2.0
+    y: 2.0
+  }
+  type: TYPE_TEXT
+  text: "Click or tap the box"
+  font: "default"
+  id: "hint"
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT
+materials {
+  name: "tint"
+  material: "/example/tint.material"
+}
