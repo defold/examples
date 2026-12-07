@@ -1,0 +1,58 @@
+[project]
+title = Rotating Box
+developer = Defold Foundation
+
+[bootstrap]
+main_collection = /example/main.collectionc
+
+[display]
+width = 720
+height = 720
+high_dpi = 1
+vsync = 0
+update_frequency = 0
+
+[engine]
+fixed_update_frequency = 60
+max_time_step = 0.1
+
+[physics]
+type = 2D
+gravity_y = -1000.0
+scale = 0.01
+velocity_threshold = 100.0
+use_fixed_timestep = 1
+max_collision_object_count = 16384
+max_contacts = 256
+max_collisions = 128
+trigger_overlap_capacity = 8192
+
+[box2d]
+worker_count = 3
+
+[native_extension]
+app_manifest = /box2d_v3.appmanifest
+
+[collection]
+max_instances = 16384
+
+[sprite]
+max_count = 16384
+
+[graphics]
+max_draw_calls = 4096
+
+[input]
+game_binding = /input/game.input_bindingc
+
+[html5]
+scale_mode = no_scale
+show_fullscreen_button = 0
+show_made_with_defold = 0
+heap_size = 64
+
+[render]
+clear_color_red = 0.160156
+clear_color_green = 0.164063
+clear_color_blue = 0.183594
+

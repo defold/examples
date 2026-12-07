@@ -1,0 +1,202 @@
+script: "/example/hud.gui_script"
+fonts {
+  name: "example"
+  font: "/example/example.font"
+}
+nodes {
+  position {
+    x: 30.0
+    y: 680.0
+  }
+  size {
+    x: 200.0
+    y: 30.0
+  }
+  color {
+    x: 0.55
+    y: 0.87
+    z: 0.91
+  }
+  type: TYPE_TEXT
+  text: "4000 boxes"
+  font: "example"
+  id: "total"
+  pivot: PIVOT_W
+  inherit_alpha: true
+  font_size: 20.0
+}
+nodes {
+  position {
+    x: 690.0
+    y: 680.0
+  }
+  size {
+    x: 180.0
+    y: 30.0
+  }
+  color {
+    x: 0.97
+    y: 0.72
+    z: 0.46
+  }
+  type: TYPE_TEXT
+  text: "0 fallen"
+  font: "example"
+  id: "fallen"
+  pivot: PIVOT_E
+  inherit_alpha: true
+  font_size: 20.0
+}
+nodes {
+  position {
+    x: 360.0
+    y: 680.0
+  }
+  size {
+    x: 280.0
+    y: 30.0
+  }
+  color {
+    x: 0.95
+    y: 0.95
+    z: 0.97
+  }
+  type: TYPE_TEXT
+  text: "Measuring..."
+  font: "example"
+  id: "frame_time"
+  inherit_alpha: true
+  font_size: 22.0
+}
+nodes {
+  position {
+    x: 270.0
+    y: 32.0
+  }
+  size {
+    x: 220.0
+    y: 32.0
+  }
+  color {
+    x: 0.95
+    y: 0.95
+    z: 0.97
+  }
+  type: TYPE_TEXT
+  text: "Target: 4000"
+  font: "example"
+  id: "target"
+  inherit_alpha: true
+  font_size: 20.0
+}
+nodes {
+  position {
+    x: 90.0
+    y: 32.0
+  }
+  size {
+    x: 110.0
+    y: 44.0
+  }
+  color {
+    x: 0.24
+    y: 0.29
+    z: 0.34
+  }
+  type: TYPE_BOX
+  id: "decrease"
+  inherit_alpha: true
+}
+nodes {
+  size {
+    x: 110.0
+    y: 44.0
+  }
+  color {
+    x: 0.95
+    y: 0.95
+    z: 0.97
+  }
+  type: TYPE_TEXT
+  text: "-1000"
+  font: "example"
+  id: "decrease_text"
+  parent: "decrease"
+  inherit_alpha: true
+  font_size: 20.0
+}
+nodes {
+  position {
+    x: 450.0
+    y: 32.0
+  }
+  size {
+    x: 110.0
+    y: 44.0
+  }
+  color {
+    x: 0.24
+    y: 0.29
+    z: 0.34
+  }
+  type: TYPE_BOX
+  id: "increase"
+  inherit_alpha: true
+}
+nodes {
+  size {
+    x: 110.0
+    y: 44.0
+  }
+  color {
+    x: 0.95
+    y: 0.95
+    z: 0.97
+  }
+  type: TYPE_TEXT
+  text: "+1000"
+  font: "example"
+  id: "increase_text"
+  parent: "increase"
+  inherit_alpha: true
+  font_size: 20.0
+}
+nodes {
+  position {
+    x: 610.0
+    y: 32.0
+  }
+  size {
+    x: 140.0
+    y: 44.0
+  }
+  color {
+    x: 0.2
+    y: 0.42
+    z: 0.46
+  }
+  type: TYPE_BOX
+  id: "reset"
+  inherit_alpha: true
+}
+nodes {
+  size {
+    x: 140.0
+    y: 44.0
+  }
+  color {
+    x: 0.95
+    y: 0.95
+    z: 0.97
+  }
+  type: TYPE_TEXT
+  text: "Reset"
+  font: "example"
+  id: "reset_text"
+  parent: "reset"
+  inherit_alpha: true
+  font_size: 20.0
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT
+max_nodes: 16
