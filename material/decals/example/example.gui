@@ -1,0 +1,26 @@
+fonts {
+  name: "example"
+  font: "/example/example.font"
+}
+nodes {
+  position {
+    x: 360.0
+    y: 660.0
+  }
+  scale {
+    x: 1.5
+    y: 1.5
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Left mouse - rotate model\n"
+  "Right mouse  - move decal"
+  font: "example"
+  id: "text"
+  inherit_alpha: true
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT

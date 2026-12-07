@@ -1,0 +1,9 @@
+name: "decal"
+tags: "model"
+vertex_program: "/example/decal.vp"
+fragment_program: "/example/decal.fp"
+vertex_space: VERTEX_SPACE_LOCAL
+vertex_constants { name: "view_proj" type: CONSTANT_TYPE_VIEWPROJ }
+vertex_constants { name: "model_to_projector" type: CONSTANT_TYPE_USER_MATRIX4 }
+samplers { name: "skin_texture" wrap_u: WRAP_MODE_CLAMP_TO_EDGE wrap_v: WRAP_MODE_CLAMP_TO_EDGE filter_min: FILTER_MODE_MIN_LINEAR filter_mag: FILTER_MODE_MAG_LINEAR }
+samplers { name: "logo_texture" wrap_u: WRAP_MODE_CLAMP_TO_EDGE wrap_v: WRAP_MODE_CLAMP_TO_EDGE filter_min: FILTER_MODE_MIN_LINEAR filter_mag: FILTER_MODE_MAG_LINEAR }
