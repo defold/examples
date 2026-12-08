@@ -1,0 +1,65 @@
+name: "decals"
+scale_along_z: 0
+embedded_instances {
+  id: "character"
+  data: "components {\n"
+  "  id: \"script\"\n"
+  "  component: \"/example/main.script\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"model\"\n"
+  "  type: \"model\"\n"
+  "  data: \"mesh: \\\"/assets/character-medium.glb\\\"\\n"
+  "skeleton: \\\"/assets/character-medium.glb\\\"\\n"
+  "animations: \\\"/assets/walk.glb\\\"\\n"
+  "default_animation: \\\"Walk\\\"\\n"
+  "materials {\\n"
+  "  name: \\\"skin\\\"\\n"
+  "  material: \\\"/example/decal.material\\\"\\n"
+  "  textures {\\n"
+  "    sampler: \\\"skin_texture\\\"\\n"
+  "    texture: \\\"/assets/skater-masculine.png\\\"\\n"
+  "  }\\n"
+  "  textures {\\n"
+  "    sampler: \\\"logo_texture\\\"\\n"
+  "    texture: \\\"/builtins/assets/images/logo/logo_blue_256.png\\\"\\n"
+  "  }\\n"
+  "}\\n"
+  "create_go_bones: false\\n"
+  "\"\n"
+  "  position {\n"
+  "    y: -2.0\n"
+  "  }\n"
+  "}\n"
+  ""
+  scale3 {
+    x: 0.45
+    y: 0.45
+    z: 0.45
+  }
+}
+embedded_instances {
+  id: "camera"
+  data: "embedded_components {\n"
+  "  id: \"camera\"\n"
+  "  type: \"camera\"\n"
+  "  data: \"aspect_ratio: 1.0\\n"
+  "fov: 0.7854\\n"
+  "near_z: 0.1\\n"
+  "far_z: 30.0\\n"
+  "auto_aspect_ratio: 1\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    z: 3.2
+  }
+}
+embedded_instances {
+  id: "info"
+  data: "components {\n"
+  "  id: \"example\"\n"
+  "  component: \"/example/example.gui\"\n"
+  "}\n"
+  ""
+}

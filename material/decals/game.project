@@ -1,0 +1,26 @@
+[project]
+title = Decals
+
+[bootstrap]
+main_collection = /example/main.collectionc
+
+[input]
+game_binding = /example/input.input_bindingc
+
+[display]
+width = 720
+height = 720
+high_dpi = 1
+samples = 4
+
+[html5]
+scale_mode = no_scale
+show_fullscreen_button = 0
+show_made_with_defold = 0
+heap_size = 64
+
+[render]
+clear_color_red = 0.160156
+clear_color_green = 0.164063
+clear_color_blue = 0.183594
+
