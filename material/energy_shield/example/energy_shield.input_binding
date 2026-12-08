@@ -1,0 +1,8 @@
+mouse_trigger {
+  input: MOUSE_BUTTON_1
+  action: "hit"
+}
+key_trigger {
+  input: KEY_SPACE
+  action: "energy_shield_toggle"
+}

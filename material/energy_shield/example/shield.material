@@ -1,0 +1,100 @@
+name: "shield"
+tags: "shield"
+vertex_program: "/example/shield.vp"
+fragment_program: "/example/shield.fp"
+vertex_space: VERTEX_SPACE_LOCAL
+vertex_constants {
+  name: "mtx_view"
+  type: CONSTANT_TYPE_VIEW
+}
+vertex_constants {
+  name: "mtx_proj"
+  type: CONSTANT_TYPE_PROJECTION
+}
+fragment_constants {
+  name: "time"
+  type: CONSTANT_TYPE_TIME
+}
+fragment_constants {
+  name: "fresnel_settings"
+  type: CONSTANT_TYPE_USER
+  value {
+    x: 3.0
+    y: 0.82
+  }
+}
+fragment_constants {
+  name: "hex_settings"
+  type: CONSTANT_TYPE_USER
+  value {
+    x: 10.0
+    y: 0.75
+    z: 0.03
+    w: 0.1
+  }
+}
+fragment_constants {
+  name: "flow_settings"
+  type: CONSTANT_TYPE_USER
+  value {
+    x: 4.2
+    y: 0.42
+    z: 0.22
+  }
+}
+fragment_constants {
+  name: "dissolve_settings"
+  type: CONSTANT_TYPE_USER
+  value {
+    x: 3.1
+    y: 0.09
+    z: 1.25
+  }
+}
+fragment_constants {
+  name: "hit_settings"
+  type: CONSTANT_TYPE_USER
+  value {
+    x: 1.65
+    y: 0.075
+    z: 2.15
+    w: 0.018
+  }
+}
+fragment_constants {
+  name: "hits"
+  type: CONSTANT_TYPE_USER
+  value { x: 0.0 y: 0.0 z: 0.0 w: 0.0 }
+}
+attributes {
+  name: "shield_color"
+  semantic_type: SEMANTIC_TYPE_COLOR
+  step_function: VERTEX_STEP_FUNCTION_INSTANCE
+  double_values {
+    v: 0.05
+    v: 0.55
+    v: 1.0
+    v: 1.0
+  }
+}
+attributes {
+  name: "damage_color"
+  semantic_type: SEMANTIC_TYPE_COLOR
+  step_function: VERTEX_STEP_FUNCTION_INSTANCE
+  double_values {
+    v: 1.0
+    v: 0.08
+    v: 0.015
+    v: 1.0
+  }
+}
+attributes {
+  name: "shield_state"
+  step_function: VERTEX_STEP_FUNCTION_INSTANCE
+  double_values {
+    v: 1.0
+    v: 1.0
+    v: 0.0
+    v: 0.0
+  }
+}
