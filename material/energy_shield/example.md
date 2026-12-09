@@ -37,7 +37,7 @@ Example collection includes:
   - ambient light `fill` for general ambient light
   - point light `key` that lights the scene from above, in front and to the left.
 
-![setup](setup.png)
+![Setup](setup.png)
 
 Select `shield.material` to see how the script and shaders connect:
 
@@ -46,7 +46,7 @@ Select `shield.material` to see how the script and shaders connect:
 - The **shield_state** vertex attribute stores the reveal amount in X and remaining life in Y. Try changing **shield_color** or **damage_color** to set the colors at full and empty life.
 - The **hits** fragment constant has six slots. Each stores the contact point in XYZ and its start time in seconds in W. In **hit_settings**, X changes the ring speed and Y changes its width.
 
-![shield_material](shield_material.png)
+![Shield Material](material.png)
 
 The core and floor share the built-in `model_lit.material`. Set the **tex0** texture slot on both models to `pixel_blue.png`.
 
