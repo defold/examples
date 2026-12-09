@@ -1,0 +1,150 @@
+name: "energy_shield"
+scale_along_z: 1
+embedded_instances {
+  id: "shield"
+  data: "components {\n"
+  "  id: \"controller\"\n"
+  "  component: \"/example/energy_shield.script\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"model\"\n"
+  "  type: \"model\"\n"
+  "  data: \"mesh: \\\"/builtins/assets/gltf/sphere.gltf\\\"\\n"
+  "name: \\\"{{NAME}}\\\"\\n"
+  "materials {\\n"
+  "  name: \\\"default\\\"\\n"
+  "  material: \\\"/example/shield.material\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"collisionobject\"\n"
+  "  type: \"collisionobject\"\n"
+  "  data: \"type: COLLISION_OBJECT_TYPE_STATIC\\n"
+  "mass: 0.0\\n"
+  "friction: 0.0\\n"
+  "restitution: 0.0\\n"
+  "group: \\\"shield\\\"\\n"
+  "mask: \\\"default\\\"\\n"
+  "embedded_collision_shape {\\n"
+  "  shapes {\\n"
+  "    shape_type: TYPE_SPHERE\\n"
+  "    position {\\n"
+  "    }\\n"
+  "    rotation {\\n"
+  "    }\\n"
+  "    index: 0\\n"
+  "    count: 1\\n"
+  "  }\\n"
+  "  data: 0.5\\n"
+  "}\\n"
+  "event_collision: false\\n"
+  "event_contact: false\\n"
+  "event_trigger: false\\n"
+  "\"\n"
+  "}\n"
+  ""
+  scale3 {
+    x: 4.0
+    y: 4.0
+    z: 4.0
+  }
+}
+embedded_instances {
+  id: "camera"
+  data: "embedded_components {\n"
+  "  id: \"camera\"\n"
+  "  type: \"camera\"\n"
+  "  data: \"aspect_ratio: 1.0\\n"
+  "fov: 0.7853982\\n"
+  "near_z: 0.1\\n"
+  "far_z: 20.0\\n"
+  "auto_aspect_ratio: 1\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    z: 11.0
+  }
+}
+embedded_instances {
+  id: "core"
+  data: "embedded_components {\n"
+  "  id: \"model\"\n"
+  "  type: \"model\"\n"
+  "  data: \"mesh: \\\"/example/assets/defold_logo.gltf\\\"\\n"
+  "name: \\\"{{NAME}}\\\"\\n"
+  "materials {\\n"
+  "  name: \\\"Material\\\"\\n"
+  "  material: \\\"/builtins/materials/model_lit.material\\\"\\n"
+  "  textures {\\n"
+  "    sampler: \\\"tex0\\\"\\n"
+  "    texture: \\\"/example/assets/pixel_blue.png\\\"\\n"
+  "  }\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  rotation {
+    x: -0.25881904
+    y: -9.034489E-5
+    z: 3.3717172E-4
+    w: 0.96592575
+  }
+}
+embedded_instances {
+  id: "floor"
+  data: "embedded_components {\n"
+  "  id: \"model\"\n"
+  "  type: \"model\"\n"
+  "  data: \"mesh: \\\"/builtins/assets/gltf/cube.gltf\\\"\\n"
+  "name: \\\"{{NAME}}\\\"\\n"
+  "materials {\\n"
+  "  name: \\\"default\\\"\\n"
+  "  material: \\\"/builtins/materials/model_lit.material\\\"\\n"
+  "  textures {\\n"
+  "    sampler: \\\"tex0\\\"\\n"
+  "    texture: \\\"/example/assets/pixel_blue.png\\\"\\n"
+  "  }\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    y: -2.25
+  }
+  scale3 {
+    x: 8.0
+    y: 0.25
+    z: 8.0
+  }
+}
+embedded_instances {
+  id: "lighting"
+  data: "embedded_components {\n"
+  "  id: \"fill\"\n"
+  "  type: \"ambient_light\"\n"
+  "  data: \"data {\\n"
+  "  struct {\\n"
+  "    fields { key: \\\"color\\\" value { list { values { number: 0.75 } values { number: 0.84 } values { number: 1 } } } }\\n"
+  "    fields { key: \\\"intensity\\\" value { number: 0.32 } }\\n"
+  "  }\\n"
+  "}\\n\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"key\"\n"
+  "  type: \"point_light\"\n"
+  "  data: \"data {\\n"
+  "  struct {\\n"
+  "    fields { key: \\\"color\\\" value { list { values { number: 1 } values { number: 0.93 } values { number: 0.85 } } } }\\n"
+  "    fields { key: \\\"intensity\\\" value { number: 4.5 } }\\n"
+  "    fields { key: \\\"range\\\" value { number: 9 } }\\n"
+  "  }\\n"
+  "}\\n\"\n"
+  "}\n"
+  position {
+    x: -2.0
+    y: 2.4
+    z: 2.5
+  }
+}
