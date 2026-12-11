@@ -1,0 +1,17 @@
+fonts {
+  name: "hint"
+  font: "/example/hint.font"
+}
+nodes {
+  position {
+    x: 360.0
+    y: 690.0
+  }
+  type: TYPE_TEXT
+  text: "Click, tap or press Space to slash"
+  font: "hint"
+  id: "hint"
+  font_size: 20.0
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT
