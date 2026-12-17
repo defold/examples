@@ -48,13 +48,13 @@ local function replace_atlas_image()
 	-- load an image as a Defold buffer
 	local pixel_buffer, width, height = create_buffer_from_image("/example/resources/shipYellow_manned.png")
 
-	-- get the UV coordinates of the first image in the atlas
+	-- The first UV of this unrotated, untrimmed image is its bottom-left corner.
 	local first_uvs = atlas.geometries[1].uvs
 
-	-- this offset should not be necessary but it seems like there is an issue with the
-	-- UVs in Defold 1.5.0
-	local x = first_uvs[1] - 0
-	local y = first_uvs[2] - 6
+	-- resource.get_atlas() measures Y from the top of the atlas.
+	-- resource.set_texture() measures Y from the bottom.
+	local x = first_uvs[1]
+	local y = texture.height - first_uvs[2]
 	print(x, y)
 	print(width, height)
 
