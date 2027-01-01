@@ -7,6 +7,18 @@ import build_examples
 
 
 class BundleExportTests(unittest.TestCase):
+	def test_web_build_uses_release_unless_the_example_needs_debug_features(self):
+		for project, variant in [
+			("sprite/bunnymark", "release"),
+			("physics/dynamic", "release"),
+			("physics/apply_force", "debug"),
+			("physics/box2d_queries", "debug"),
+			("debug/profile", "debug"),
+			("debug/physics", "debug"),
+		]:
+			with self.subTest(project=project):
+				self.assertEqual(build_examples.web_variant(Path(project)), variant)
+
 	def test_exports_bundle_from_successful_build(self):
 		with tempfile.TemporaryDirectory() as tmp:
 			root = Path(tmp)
@@ -15,7 +27,8 @@ class BundleExportTests(unittest.TestCase):
 			(project / "game.project").write_text("title = Example\n")
 			output = root / "output"
 
-			def fake_build(*args, cwd, **kwargs):
+			def fake_build(args, cwd, **kwargs):
+				self.assertEqual(args[args.index("--variant") + 1], "release")
 				bundle = cwd / "build" / "default" / "Example"
 				bundle.mkdir(parents=True)
 				(bundle / "index.html").write_text("index")

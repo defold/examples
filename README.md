@@ -8,6 +8,8 @@ Pull requests build changed examples using the latest Defold beta. Changes to ma
 
 The website workflow downloads the snapshot for the dispatched run and imports its matching source revision. It can be retried manually with the `examples` action, which uses the latest successful available snapshot. On the first day of each month, the publication workflow rebuilds every example using the latest stable release and publishes the complete result only if all builds succeed. The publication workflow can also be run manually with a choice of beta or stable.
 
+Web examples use the smaller release engine by default. The `debug` category keeps the debug engine for profiling and physics visualization. If another example needs debug rendering such as `draw_line`, add its project path to `DEBUG_DRAW_EXAMPLES` in `build_examples.py`.
+
 ## Adding more examples
 Examples are grouped by category, for instance "physics", "sprite" or "collection". Each group of examples has a folder in /examples. Here's how to add a new example named "foobar" to the "sprite" category:
 
