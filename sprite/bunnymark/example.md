@@ -8,4 +8,4 @@ scripts: bunnymark.script
 thumbnail: bunnymark_thumb.png
 ---
 
-The example spawns game objects and animates them using go.animate(). An alternative bunnymark test with more options can be found [here](https://github.com/britzl/defold-bunnymark).
+The example spawns game objects and animates them using go.animate(). For more options, try the [alternative Bunnymark benchmark](https://github.com/britzl/defold-bunnymark).
