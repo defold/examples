@@ -14,6 +14,24 @@ from pathlib import Path
 BUILD_SERVER_URL = "https://build-stage.defold.com/"
 
 
+# These examples use @render: draw_line, which needs the debug renderer.
+DEBUG_DRAW_EXAMPLES = {
+	Path("physics/apply_force"),
+	Path("physics/box2d_chain_terrain"),
+	Path("physics/box2d_distance_joint"),
+	Path("physics/box2d_mouse_joint"),
+	Path("physics/box2d_queries"),
+	Path("physics/pendulum"),
+	Path("physics/raycast"),
+}
+
+
+def web_variant(project_dir: Path) -> str:
+	if project_dir.parent.name == "debug" or project_dir in DEBUG_DRAW_EXAMPLES:
+		return "debug"
+	return "release"
+
+
 def tracked_example_projects() -> list[Path]:
 	try:
 		output = subprocess.check_output(
@@ -116,7 +134,7 @@ def build_project(bob_jar: str, project_dir: Path, bundle_dir: Path | None = Non
 				"--architectures",
 				"wasm-web",
 				"--variant",
-				"debug",
+				web_variant(project_dir),
 				"--build-server",
 				BUILD_SERVER_URL,
 				"resolve",
